@@ -49,7 +49,7 @@ Smart-Resume-Analyzer/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/venumohan004/Smart-Resume-Analyzer.git
+git clone https://github.com/Venumohan004/Smart-Resume-Analyzer.git
 ```
 
 ### 2. Open the project
