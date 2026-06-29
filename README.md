@@ -156,6 +156,6 @@ This project is licensed under the MIT License.
 
 **P. Venumohan**
 
-B.Tech – Computer Science and Data Science
+B.Tech – Computer Science and Engineering [Data Science]
 
 Python | SQL | Data Analysis | Streamlit | GitHub
